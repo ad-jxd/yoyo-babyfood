@@ -1,11 +1,13 @@
 {
- "versionCode": 3,
-  "versionName": "1.1.1",
-  "apkUrl": "https://github.com/ad-jxd/yoyo-babyfood/releases/download/v1.1.1/yoyo-babyfood-1.1.1.apk",
-  "sha256": "9df028baf173b1581b11acdc9e4e8f66662c623ee0ad6263311d5098d2849977",
+  "versionCode": 4,
+  "versionName": "1.1.2",
+  "apkUrl": "https://ghfast.top/https://github.com/ad-jxd/yoyo-babyfood/releases/download/v1.1.2/yoyo-babyfood-1.1.2.apk",
+  "apkMirrors": [
+    "https://github.com/ad-jxd/yoyo-babyfood/releases/download/v1.1.2/yoyo-babyfood-1.1.2.apk",
+    "https://gh-proxy.com/https://github.com/ad-jxd/yoyo-babyfood/releases/download/v1.1.2/yoyo-babyfood-1.1.2.apk"
+  ],
+  "sha256": "9f8848b711b23240524dff6f53e487d06e2afd0554ee2968be882896daf54c7b",
   "notes": [
-    "时段划分统一为 7 段：凌晨 / 早晨 / 上午 / 中午 / 下午 / 傍晚 / 晚上",
-    "同一时段内禁止重复添加同名食谱",
-    "食材、食谱列表新增批量移动分类"
+    "修复部分已知问题"
   ]
 }
