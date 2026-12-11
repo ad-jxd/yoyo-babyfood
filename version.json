@@ -1,12 +1,11 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/ad-jxd/yoyo-babyfood/releases/download/v1.1.0/yoyo-babyfood-1.1.0.apk",
-  "sha256": "",
+ "versionCode": 3,
+  "versionName": "1.1.1",
+  "apkUrl": "https://github.com/ad-jxd/yoyo-babyfood/releases/download/v1.1.1/yoyo-babyfood-1.1.1.apk",
+  "sha256": "9df028baf173b1581b11acdc9e4e8f66662c623ee0ad6263311d5098d2849977",
   "notes": [
-    "任务页「今天吃什么」新增按食谱编辑计划时间",
-    "饮食记录新增「已打卡食谱详情」弹窗",
-    "修复全面屏侧滑返回直接退出 App 的问题",
-    "统一各弹窗视觉规范，优化列表图标"
+    "时段划分统一为 7 段：凌晨 / 早晨 / 上午 / 中午 / 下午 / 傍晚 / 晚上",
+    "同一时段内禁止重复添加同名食谱",
+    "食材、食谱列表新增批量移动分类"
   ]
 }
