@@ -1,17 +1,15 @@
 {
-  "versionCode": 6,
-  "versionName": "1.1.4",
-  "apkUrl": "https://ghfast.top/https://github.com/ad-jxd/yoyo-babyfood/releases/download/v1.1.4/yoyo-babyfood-1.1.4.apk",
+  "versionCode": 7,
+  "versionName": "1.1.5",
+  "apkUrl": "https://ghfast.top/https://github.com/ad-jxd/yoyo-babyfood/releases/download/v1.1.5/yoyo-babyfood-1.1.5.apk",
   "apkMirrors": [
-    "https://github.com/ad-jxd/yoyo-babyfood/releases/download/v1.1.4/yoyo-babyfood-1.1.4.apk",
-    "https://gh-proxy.com/https://github.com/ad-jxd/yoyo-babyfood/releases/download/v1.1.4/yoyo-babyfood-1.1.4.apk"
+    "https://github.com/ad-jxd/yoyo-babyfood/releases/download/v1.1.5/yoyo-babyfood-1.1.5.apk",
+    "https://gh-proxy.com/https://github.com/ad-jxd/yoyo-babyfood/releases/download/v1.1.5/yoyo-babyfood-1.1.5.apk"
   ],
-  "sha256": "1e234c0207d987fdcf3d199720b2f3eae741610eb1351051289bbe975e9547ed",
+  "sha256": "0b1187c186ae05560e2cac9065cefe8f3bfbab1c06c71ec09590101384748999",
   "notes": [
-    "内置食谱精简为 8 道（高铁米粉糊、小米南瓜粥、菠菜泥、胡萝卜泥、苹果泥、香蕉泥、鸡蛋羹、猪肉泥），并更新列表图",
-    "食材分类改为谷类、蔬菜、水果、肉蛋、液体、其他，配分类图标",
-    "内置食材改为 15 种并配图标，食谱食材名称同步对齐",
-    "辅食库等列表缩略图统一使用食谱图标，详情与打卡页不变",
-    "清除内置的宝宝假资料，首次启动进入录入引导"
+    "修复任务页日历冷启动默认停在当月 1 号的问题，改为定位并选中系统当天",
+    "手动选中的日期在切换辅食库 / 我的后返回任务页时保留，并自动切到对应月份",
+    "「回到今天」按钮正常更新选中日期；跨零点后「今天」标识跟随系统日期"
   ]
 }
